@@ -7078,11 +7078,6 @@ hash = "e72f73611904e14d915418f0e3c6cb483cdc600e211375c2eceb393fec5b80f1"
 metafile = true
 
 [[files]]
-file = "mods/multi-mob.pw.toml"
-hash = "2ed2196c56367ee91ccd33a5d41869e19cc202e29156b0c2ae47bd9a434704af"
-metafile = true
-
-[[files]]
 file = "mods/mythic-tinkers.pw.toml"
 hash = "257da66dd5cea2f7f935152f5fd00c008a33082fede4f72f3211f9f4ed5ddf69"
 metafile = true
@@ -7110,11 +7105,6 @@ metafile = true
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "c61bd6fd72e836737b4f360b75ec6a87a3f36d7c6799aafd8528699cdd0d9d03"
-metafile = true
-
-[[files]]
-file = "mods/primitive-mobs-reforged.pw.toml"
-hash = "e1bbe3c403c9721a91a1007dc643d17b9784d9b1ae26594f0dd213662f3bd716"
 metafile = true
 
 [[files]]
