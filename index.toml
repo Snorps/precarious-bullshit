@@ -6908,11 +6908,6 @@ hash = "91354129d4adaf2982fbf6d975331067ad39a6e408de32383ea8ff65a3c71e7a"
 metafile = true
 
 [[files]]
-file = "mods/create-winery.pw.toml"
-hash = "62cfde5f11e25ad99d9476ccfa45d6e8113fde4056f45ef93d5c8ba9a569e39f"
-metafile = true
-
-[[files]]
 file = "mods/create-wrapped.pw.toml"
 hash = "c65a229b1ee59f83b5720baf18ecfcc502f5332ec6b101a44a683fa9a9e3210a"
 metafile = true
