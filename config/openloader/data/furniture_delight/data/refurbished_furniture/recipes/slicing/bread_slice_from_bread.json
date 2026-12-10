@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 6,
+  "ingredient": {
+    "item": "minecraft:bread"
+  },
+  "result": "refurbished_furniture:bread_slice"
+}

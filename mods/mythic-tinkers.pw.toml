@@ -1,0 +1,13 @@
+name = "Mythic Tinkers"
+filename = "mythictinkers-1.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a9c386cc053b3f1278d6e26cc477dcc64e168772"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9063055
+project-id = 1392126

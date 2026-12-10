@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 2,
+  "ingredient": {
+    "item": "minecraft:pink_petals"
+  },
+  "result": "minecraft:pink_dye"
+}

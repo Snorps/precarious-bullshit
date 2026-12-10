@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 3,
+  "ingredient": {
+    "item": "minecraft:pitcher_plant"
+  },
+  "result": "minecraft:cyan_dye"
+}

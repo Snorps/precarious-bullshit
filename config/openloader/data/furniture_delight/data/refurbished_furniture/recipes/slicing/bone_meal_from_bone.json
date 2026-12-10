@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 4,
+  "ingredient": {
+    "item": "minecraft:bone"
+  },
+  "result": "minecraft:bone_meal"
+}

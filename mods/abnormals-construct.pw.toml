@@ -1,0 +1,13 @@
+name = "Abnormals Construct"
+filename = "Abnormals Construct 1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3fa1316ffd2f77358550e49e7a5e405a1dd66f5a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7164916
+project-id = 1085719

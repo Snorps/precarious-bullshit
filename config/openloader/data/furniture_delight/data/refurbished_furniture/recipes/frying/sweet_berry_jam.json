@@ -1,0 +1,9 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": {
+    "item": "minecraft:sweet_berries"
+  },
+  "result": "refurbished_furniture:sweet_berry_jam"
+ }

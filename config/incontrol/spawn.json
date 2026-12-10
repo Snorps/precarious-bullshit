@@ -1,0 +1,8 @@
+[
+  {
+    "mob": ["primitivemobs:festive_creeper", "primitivemobs:rocket_creeper", "primitivemobs:trollager"],
+    "when": "onjoin",
+	"minspawndist": 10000,
+    "result": "deny"
+  }
+]

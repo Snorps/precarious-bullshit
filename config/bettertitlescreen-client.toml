@@ -1,0 +1,15 @@
+
+["custom text"]
+	#Insert the custom title screen text you want here (supports multiple lines)
+	text = ["Precarious Bullshit V0.1", "§4M§fe§4r§fr§4y§f §fC§4h§fr§4i§fs§4t§fm§4a§fs §4E§fd§4i§ft§4i§fo§4n"]
+
+[versions]
+	#Show which version of Minecraft the client is currently running.
+	showMcVersion = false
+	#Show which version of Minecraft Coder Pack (MCP) the client is running.
+	showMcpVersion = false
+	#Show which version of Minecraft Forge the client is running.
+	showForgeVersion = false
+	#Show how many mods are loaded.
+	showModsLoaded = false
+

@@ -1,0 +1,9 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": {
+    "item": "refurbished_furniture:cheese_sandwich"
+  },
+  "result": "refurbished_furniture:cheese_toastie"
+}

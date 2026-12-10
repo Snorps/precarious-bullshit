@@ -1,0 +1,13 @@
+name = "Primitive Mobs (Reforged)"
+filename = "primitivemobsforge-1.20.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4c0998fbd66525fc189719773ff673d3e168d353"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8705046
+project-id = 1541857

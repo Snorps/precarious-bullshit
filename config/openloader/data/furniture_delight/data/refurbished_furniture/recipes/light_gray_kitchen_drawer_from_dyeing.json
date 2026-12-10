@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:light_gray_dye"
+    },
+    "K": {
+      "tag": "refurbished_furniture:coloured_kitchen_drawers"
+    }
+  },
+  "pattern": [
+    "D",
+    "K"
+  ],
+  "result": {
+    "item": "refurbished_furniture:light_gray_kitchen_drawer"
+  },
+  "show_notification": true
+}

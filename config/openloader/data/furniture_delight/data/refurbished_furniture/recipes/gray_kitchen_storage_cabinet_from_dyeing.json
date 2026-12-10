@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:gray_dye"
+    },
+    "K": {
+      "tag": "refurbished_furniture:coloured_kitchen_storage_cabinets"
+    }
+  },
+  "pattern": [
+    "KD"
+  ],
+  "result": {
+    "item": "refurbished_furniture:gray_kitchen_storage_cabinet"
+  },
+  "show_notification": true
+}

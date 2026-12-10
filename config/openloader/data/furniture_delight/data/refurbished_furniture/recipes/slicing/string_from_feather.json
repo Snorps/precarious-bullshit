@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 1,
+  "ingredient": {
+    "item": "minecraft:feather"
+  },
+  "result": "minecraft:string"
+}

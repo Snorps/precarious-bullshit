@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:white_dye"
+    },
+    {
+      "tag": "refurbished_furniture:grills"
+    }
+  ],
+  "result": {
+    "item": "refurbished_furniture:white_grill"
+  }
+}

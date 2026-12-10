@@ -1,0 +1,9 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 1.0,
+  "ingredients": {
+    "item": "minecraft:glow_berries"
+  },
+  "result": "refurbished_furniture:glow_berry_jam"
+}

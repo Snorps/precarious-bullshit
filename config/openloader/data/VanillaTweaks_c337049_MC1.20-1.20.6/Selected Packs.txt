@@ -1,0 +1,28 @@
+Vanilla Tweaks Crafting Tweaks
+Version: 1.20
+Packs:
+	unpackable ice
+	unpackable nether wart
+	unpackable wool
+	craftable gravel
+	craftable horse armor
+	craftable coral blocks 2x2
+	craftable coral blocks 3x3
+	craftable notch apples
+	craftable bundles leather
+	craftable bundles rabbit hide
+	craftable name tags
+	more trapdoors
+	more bark
+	more stairs
+	more bricks
+	back to blocks
+	double slabs
+	dropper to dispenser
+	charcoal to black dye
+	coal to black dye
+	powder to glass
+	blackstone cobblestone
+	straight to shapeless
+	universal dyeing
+	sandstone dyeing

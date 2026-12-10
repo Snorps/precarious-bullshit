@@ -1,0 +1,13 @@
+name = "Easy Panorama"
+filename = "easy-panorama-forge-1.20.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d5287b83f6b1a550983408e2bdcc9436075608f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10019360
+project-id = 1780561

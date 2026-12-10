@@ -1,0 +1,8 @@
+{
+  "type": "refurbished_furniture:cutting_board_slicing",
+  "count": 9,
+  "ingredient": {
+    "item": "minecraft:slime_block"
+  },
+  "result": "minecraft:slime_ball"
+}
