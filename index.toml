@@ -6938,6 +6938,11 @@ hash = "15fde21b460da14a373c6976cb4970c2dfa3098c5b4ec851c66d7d5d39ce72b6"
 metafile = true
 
 [[files]]
+file = "mods/ears.pw.toml"
+hash = "d0782112ea26b9b18f57d9a860bf581016687d26186e0d0dc8f6de5f54654b82"
+metafile = true
+
+[[files]]
 file = "mods/easy-panorama.pw.toml"
 hash = "0746121a525091928dae680d27bda2db7bea26ead7ac0022caa258c597b7d46c"
 metafile = true
