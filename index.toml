@@ -7143,6 +7143,11 @@ hash = "23b27f2141b4c6495b8f6fef337697c5b63ae11912b0cd521b07659084ee22fc"
 metafile = true
 
 [[files]]
+file = "mods/tinker-delight.pw.toml"
+hash = "7fe3c496758e54f1038be900a0b8fd31621c108a19bdcb8392c7fb2d52ad0d7f"
+metafile = true
+
+[[files]]
 file = "mods/tinkers-compatibility.pw.toml"
 hash = "f87af26849fb133c2358738993d2f6a3f87c76ecd18acbcab1bcc024d06dc679"
 metafile = true
