@@ -5405,8 +5405,36 @@ file = "config/openloader/data/VanillaTweaks_c337049_MC1.20-1.20.6/pack.mcmeta"
 hash = "0372707ae18e38e6cc8d769fae066fb7d7680b6e1cd63550d7162bf1286ef850"
 
 [[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_abyssal_chasm.json"
+hash = "02468d8c8cd26c9fd61cac594250a553f2bfe2b0b6c81a8cae66a697e2d12b13"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_candy_cavity.json"
+hash = "8a957cae20f8ee2e94c3a170ad0dcef250b1ec1c3f63b30b33aaca5312ac2500"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_forlorn_hollows.json"
+hash = "bc391079d7ec6326e28bb8cc4127332097c52469e5a75c384a1f3927de041c21"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_magnetic_caves.json"
+hash = "72913b90dd2d77d24f45492a20ddaa1e7c7b8574e32c68915e2ba94a2cae2e57"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_primordial_caves.json"
+hash = "3c40bc6b788810daded6c402da458246b9a00ea1ca15abe109e72313d476fb81"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_toxic_caves.json"
+hash = "098d59a2d6bfa26f151eae02afa7e3ae5c9a100f575d42d6d331ac0bc706b798"
+
+[[files]]
 file = "config/openloader/data/distant_strongholds/data/betterstrongholds/worldgen/structure_set/stronghold.json"
 hash = "6594689dea3cdaaf16f0942570c66586b711bb74aa432b52bd35d0ef27607275"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/data/precarious_bullshit/loot_tables/stronghold_map.json"
+hash = "b26e89f30a6b9687d643b2918a9d9f07c47ad8cd267704d04478bd69dbb18e1f"
 
 [[files]]
 file = "config/openloader/data/distant_strongholds/pack.mcmeta"

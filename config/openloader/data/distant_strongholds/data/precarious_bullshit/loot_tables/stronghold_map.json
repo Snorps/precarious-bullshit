@@ -1,0 +1,28 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "minecraft:map",
+                    "functions": [
+                        {
+                            "function": "minecraft:exploration_map",
+                            "destination": "betterstrongholds:better_strongholds",
+                            "decoration": "JUNGLE_TEMPLE"
+                        },
+                        {
+                            "function": "minecraft:set_name",
+                            "name": {
+                                "text": "Stronghold Explorer Map",
+                                "italic":"true"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+
