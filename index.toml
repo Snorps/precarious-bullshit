@@ -5405,6 +5405,14 @@ file = "config/openloader/data/VanillaTweaks_c337049_MC1.20-1.20.6/pack.mcmeta"
 hash = "0372707ae18e38e6cc8d769fae066fb7d7680b6e1cd63550d7162bf1286ef850"
 
 [[files]]
+file = "config/openloader/data/distant_strongholds/data/betterstrongholds/worldgen/structure_set/stronghold.json"
+hash = "6594689dea3cdaaf16f0942570c66586b711bb74aa432b52bd35d0ef27607275"
+
+[[files]]
+file = "config/openloader/data/distant_strongholds/pack.mcmeta"
+hash = "09a34ba7819d4680552d1a0b816a8d3ecac47493e0b8aac4a4b7adca9fc44f1c"
+
+[[files]]
 file = "config/openloader/data/furniture_delight/data/ae2/tags/worldgen/biome/has_meteorites.json"
 hash = "321221648fdea9ade75cb1c13a3c3d0c9c514b62149d25d0bc44c35f8732989a"
 
@@ -7100,6 +7108,11 @@ metafile = true
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "c61bd6fd72e836737b4f360b75ec6a87a3f36d7c6799aafd8528699cdd0d9d03"
+metafile = true
+
+[[files]]
+file = "mods/quark-oddities.pw.toml"
+hash = "056c481f39ce13ff8b3fa09fc5dd6b6549676135de8eb890ddc96ad180a4e383"
 metafile = true
 
 [[files]]
