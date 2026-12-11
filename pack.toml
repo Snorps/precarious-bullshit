@@ -1,12 +1,12 @@
 name = "Precarious Bullshit"
 author = "Snorps"
-version = "v0.2.3"
+version = "v0.2.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1640e49091223c765c905fff1415f9fda9c01cfd1d1ec95694477379fc3e9cc8"
+hash = "c2275265eba85b474c9003e2e3e4809039146738319c02ac72196b26cf8d2c40"
 
 [versions]
 forge = "47.4.28"
