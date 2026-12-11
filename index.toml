@@ -6958,11 +6958,6 @@ hash = "d6d6f896494ce5a9c02fb11f8c929124d19308652f602bf530164cf5d204e6de"
 metafile = true
 
 [[files]]
-file = "mods/endremastered.pw.toml"
-hash = "1ffaef24c14f837b9664ea98a4bc019e7b95f3312e7f81672cb8eba50a30f1db"
-metafile = true
-
-[[files]]
 file = "mods/environmental.pw.toml"
 hash = "9825060ebdf517eaa5e9d341fcb13816698aa0a39c21953439681e61c36943ff"
 metafile = true
