@@ -7056,6 +7056,11 @@ hash = "87794d8ea2eefedf0c045fdfc9bb70b97f2b40130b95e61af773dfbbcd4205a1"
 metafile = true
 
 [[files]]
+file = "mods/map-distance-fix.pw.toml"
+hash = "7cae4b35b7e813a9c9d9bd8757fd48bd2685a40c224a7f98db46099d8cfe85cd"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "a76a1f1d2139ebe5c31c628ed4bb01f3795cfae931dda4093047260507bbfd43"
 metafile = true
