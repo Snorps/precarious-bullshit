@@ -5405,6 +5405,30 @@ file = "config/openloader/data/VanillaTweaks_c337049_MC1.20-1.20.6/pack.mcmeta"
 hash = "0372707ae18e38e6cc8d769fae066fb7d7680b6e1cd63550d7162bf1286ef850"
 
 [[files]]
+file = "config/openloader/data/afk display v1.1.19 (MC 26.4).zip"
+hash = "d59644b0c04434aef240a6ab19f15021b7724f7a0cb9c6aa06389ce4435bae7b"
+
+[[files]]
+file = "config/openloader/data/armor statues v2.8.25 (MC 26.4).zip"
+hash = "44a6fa668cc4bfc050ac4e612bb498103176c1c400ccbe36878110f5fb003b6a"
+
+[[files]]
+file = "config/openloader/data/cauldron concrete v3.1.3 (MC 26.4).zip"
+hash = "d37a176aa10598e78c2d87493fa819a5a4f95d9c361d136b87c2881426253454"
+
+[[files]]
+file = "config/openloader/data/cauldron mud v1.0.12 (MC 26.4).zip"
+hash = "45e5db0e802bf6a970465fa3a8c0fbb7019e78535ea7a2e80bd65bfd470070a8"
+
+[[files]]
+file = "config/openloader/data/coordinates hud v1.2.20 (MC 26.4).zip"
+hash = "a16594a3083565fc7578e9da6ba262f1ab06b1eff57c475caeb2eb14bd04e475"
+
+[[files]]
+file = "config/openloader/data/custom nether portals v2.3.22 (MC 26.4).zip"
+hash = "ae64c0c2e844936cb03efab22356a1d76274308a2d99d9a04d28535df1a6962b"
+
+[[files]]
 file = "config/openloader/data/distant_strongholds/data/alexscaves/loot_tables/chests/underground_cabin_abyssal_chasm.json"
 hash = "02468d8c8cd26c9fd61cac594250a553f2bfe2b0b6c81a8cae66a697e2d12b13"
 
@@ -5439,6 +5463,22 @@ hash = "b26e89f30a6b9687d643b2918a9d9f07c47ad8cd267704d04478bd69dbb18e1f"
 [[files]]
 file = "config/openloader/data/distant_strongholds/pack.mcmeta"
 hash = "09a34ba7819d4680552d1a0b816a8d3ecac47493e0b8aac4a4b7adca9fc44f1c"
+
+[[files]]
+file = "config/openloader/data/double shulker shells v1.3.19 (MC 26.4).zip"
+hash = "c31242331f539803eeb62b3505af3f0b30964d7c519e6c22c7e124b31dc98ec2"
+
+[[files]]
+file = "config/openloader/data/durability ping v1.1.20 (MC 26.4).zip"
+hash = "75982b2088a55a227c2539867d9198271fbf09a58af5dcdadb2697b7d91d7b8e"
+
+[[files]]
+file = "config/openloader/data/ender chest always drops v1.0.11 (MC 26.4).zip"
+hash = "ddb18dcd01024517cd4f907bbe42779f2e1fab465da22ee7fe561eb8190135f3"
+
+[[files]]
+file = "config/openloader/data/fast leaf decay v2.0.24 (MC 26.4).zip"
+hash = "cddfeb7332eb24bdd2e2f197fb11c4dfdba5ae7bd7e8ac5cce647f498467f8c5"
 
 [[files]]
 file = "config/openloader/data/furniture_delight/data/ae2/tags/worldgen/biome/has_meteorites.json"
@@ -6557,6 +6597,82 @@ file = "config/openloader/data/furniture_delight/pack.mcmeta"
 hash = "f5b4993462082f66cb8d7c9dd7b45935e082b79f776c30c24f9ef604f88428b0"
 
 [[files]]
+file = "config/openloader/data/mini blocks v1.1.9 (MC 26.4).zip"
+hash = "3ff85238b49516dad0f763cf26103f43cf3672659b87e5a2df3c8ee339e1f6a8"
+
+[[files]]
+file = "config/openloader/data/more effective tools v1.0.13 (MC 26.4).zip"
+hash = "c627c3b93c75346d0acd41788f88ee923bceb429d8b1cc66278670205c2aefe2"
+
+[[files]]
+file = "config/openloader/data/more mob heads v2.21.0 (MC 26.4).zip"
+hash = "c8096c676c40e9f22f3a2dd2245396bae84d6139a40185b43ef75546749a007a"
+
+[[files]]
+file = "config/openloader/data/name colors v1.0.17 (MC 26.4).zip"
+hash = "21ca9dec217cd903cc2aebb20f3139c62b8f05481c1ddd2d00b08694b9e3063c"
+
+[[files]]
+file = "config/openloader/data/player head drops v1.1.19 (MC 26.4).zip"
+hash = "ad766821847e2930a1190abedaaff066769368c7bab0ef727929ea93ae801ec2"
+
+[[files]]
+file = "config/openloader/data/real time clock v1.1.19 (MC 26.4).zip"
+hash = "37e1c70d1ea7db113a48af10dda95705efceb9a30a07755fc4e99327b5e1243b"
+
+[[files]]
+file = "config/openloader/data/silence mobs v1.2.13 (MC 26.4).zip"
+hash = "f6822cb6105daea87a4dc646613b8c51c3e16165396cff4fb907720a72c6819b"
+
+[[files]]
+file = "config/openloader/data/spawning spheres v1.1.19 (MC 26.4).zip"
+hash = "75257884b31a6d0b4ad995a43db58a1912bac652d600890b025ff54f0e0cf30d"
+
+[[files]]
+file = "config/openloader/data/spectator conduit power v1.1.19 (MC 26.4).zip"
+hash = "28f245c91194585de52520dc640df01ac22aa46f8e70d44015d438937b84c488"
+
+[[files]]
+file = "config/openloader/data/spectator night vision v1.1.19 (MC 26.4).zip"
+hash = "1f4459401cabdcf82e036bbe92ad104b25acac098696a27291f42751190f3b54"
+
+[[files]]
+file = "config/openloader/data/storm channeling v1.0.11 (MC 26.4).zip"
+hash = "ed955695387eb30667ff1b37e39e692b000a42136a09b8dfa9636f8663d630e7"
+
+[[files]]
+file = "config/openloader/data/terracotta rotation wrench v2.0.4 (MC 26.4).zip"
+hash = "519726a6af696a7d4dced00d06e37cbaf1e97e62130ec55fc29f6bd74a7ebd9f"
+
+[[files]]
+file = "config/openloader/data/track raw statistics v1.7.15 (MC 26.4).zip"
+hash = "d99bad23fbeddbeece7ba1982b84818b2f6c9d6de6a3b341dea282a282a688f0"
+
+[[files]]
+file = "config/openloader/data/track statistics v1.1.21 (MC 26.4).zip"
+hash = "8ca59eede906bcc91a8ce7bc4ee980dec249c6e613650c503c41e48dc0d01a4f"
+
+[[files]]
+file = "config/openloader/data/villager death messages v1.2.21 (MC 26.4).zip"
+hash = "f07c3c6931251ae3c8a308bcc359300db7ffe29c73b905886c3ae427c299bb07"
+
+[[files]]
+file = "config/openloader/data/villager workstation highlights v1.1.19 (MC 26.4).zip"
+hash = "cc458d7ce3e564560d13a269408591fb5241c30b9d52d0bf7adc99b980dcbdc9"
+
+[[files]]
+file = "config/openloader/data/wandering trader announcements v1.0.12 (MC 26.4).zip"
+hash = "b83a57486f4910af1f97ba15410b918a6466470faaa34ee66cf69517abaa80a7"
+
+[[files]]
+file = "config/openloader/data/wandering trades v1.7.19 (MC 26.4).zip"
+hash = "cdbd5b8a1320d3ccaa14f5a1aaf4d14fe50100599dfb707ad8f1c2f4bbc9ed6a"
+
+[[files]]
+file = "config/openloader/data/wood stripper v1.0.3 (MC 26.4).zip"
+hash = "de3f510b3ca1e78d609366017a8a0f0810bb5cad8215d35fa6dde9f11c4cc542"
+
+[[files]]
 file = "config/openloader/resources/Precarious Bullshit/assets/minecraft/textures/gui/title/background/panorama_0.png"
 hash = "428497dfb30cad70a15142ba905e26dbfde9b827de06eb2756155376d0807dbd"
 
@@ -6694,7 +6810,7 @@ hash = "e441a4d0d6f8ca65617c56691c044351fd49da819a39b251e8389d1a9be7e990"
 
 [[files]]
 file = "config/savage_and_ravage-common.toml"
-hash = "67991d380168181af973faa324d54f8208c3989e4a2e5ffc974f9a3d4c4bcfec"
+hash = "16f2076d09a7127b693a290520157eda12db1ddee316ad348b20cca1061bea88"
 
 [[files]]
 file = "config/selling_bin-client-1.toml.bak"
@@ -6823,6 +6939,10 @@ hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
 [[files]]
 file = "config/zeta-common.toml"
 hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
+
+[[files]]
+file = "defaultconfigs/starcatcher-server.toml"
+hash = "390a302b783c16a21460bb1487422a37874ad547492f4d63b52323bf685675dd"
 
 [[files]]
 file = "icon.png"
@@ -7021,11 +7141,6 @@ metafile = true
 [[files]]
 file = "mods/framework.pw.toml"
 hash = "376f8a190f00bd120193d7a665ebe1b03dfe329cc395f7d944f7216c1182c84d"
-metafile = true
-
-[[files]]
-file = "mods/goblin-traders.pw.toml"
-hash = "603b8fe672b8f62539763ee788341ede0c6441abe0cc3cf5f1b58c1094714b27"
 metafile = true
 
 [[files]]
