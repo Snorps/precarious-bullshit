@@ -8068,11 +8068,6 @@ hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
 
 [[files]]
-file = "mods/ender-trigon.pw.toml"
-hash = "1e68ed98d9756878824419128b1cb77366c50fc829028ea8ef00aca557cd33dd"
-metafile = true
-
-[[files]]
 file = "mods/endergetic.pw.toml"
 hash = "d6d6f896494ce5a9c02fb11f8c929124d19308652f602bf530164cf5d204e6de"
 metafile = true
