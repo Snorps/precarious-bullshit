@@ -1,6 +1,6 @@
 [	
   {
-    "mob": ["alexsmobs:jerboa", "alexsmobs:sugar_glider", "primitivemobs:trollager"],
+    "mob": ["alexsmobs:jerboa", "alexsmobs:sugar_glider", "alexsmobs:seal"],
     "when": "onjoin",
     "result": "allow"
   },

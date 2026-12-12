@@ -1010,7 +1010,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "9f1230be67b76f802548a1bd234eae1d4922bcb61d63e2f5c3e6dfc30ea32a92"
+hash = "53a9318eef96deb57e37c8f1130bb25f4a2cd90db101d884b6a6c198b74940b6"
 
 [[files]]
 file = "config/incontrol/spawner.json"
