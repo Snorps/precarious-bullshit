@@ -1,8 +1,36 @@
-[
+[	
   {
-    "mob": ["primitivemobs:festive_creeper", "primitivemobs:rocket_creeper", "primitivemobs:trollager"],
+    "mob": ["alexsmobs:jerboa", "alexsmobs:sugar_glider", "primitivemobs:trollager"],
     "when": "onjoin",
-	"minspawndist": 10000,
+    "result": "allow"
+  },
+  {
+    "mod": "alexsmobs",
+	"dimension": "minecraft:the_end",
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "mod": "alexsmobs",
+	"structure": "betterstrongholds:stronghold",
+    "when": "onjoin",
+    "result": "allow"
+  }, 
+  {
+    "mod": "alexsmobs",
+	"structure": "betterfortresses:fortress",
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "mod": "alexsmobs",
+	"structure": "minecraft:deep_dark",
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "mod": "alexsmobs",
+    "when": "onjoin",
     "result": "deny"
   }
 ]

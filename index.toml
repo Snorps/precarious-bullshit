@@ -6,7 +6,7 @@ hash = "8f8753fcca193c9ecd09df0d8bfaabb6ead744697294b9a38813fe94df7b5358"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "76132360abda99a40eccbead1433ccb688f5cca9b39cae1f568eb823947b576c"
+hash = "31528ab3e12f1a0e080d66afa1c1a3a8ae73c704e385315295fb4e3857c2bcd4"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -46,7 +46,7 @@ hash = "c9bac7a9ff512efaf495ce5d89299a5c6533cecae11d3c87c9bc2a28595db77e"
 
 [[files]]
 file = "config/Mekanism/world.toml"
-hash = "544ac46d6c31a23a028f6b871ff187fdf13aae57050c5d8b7dac3be5e10353b3"
+hash = "ed6d4298aeb793c83d69288b648272ec1ebb8fa6dcaa8d4eeaa2d74b9b8a008e"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -554,7 +554,7 @@ hash = "4d4107ba6cbe0724677ca514f1047276eaf65e156cb4b3358830f7b4dee316bc"
 
 [[files]]
 file = "config/biomesize.json"
-hash = "86d1ab34e4ae477246269de23948c0c093f7de90f18ecf2353d40e0f27aade10"
+hash = "78109d262062045eed0f5d49115638cd0e6e58dcb5cb16652e750608be003fe2"
 
 [[files]]
 file = "config/blueprint-client.toml"
@@ -570,7 +570,7 @@ hash = "ac4fad73b20151ee9f0de09dcc137310e5dcb44b68164c1d739eb562de848992"
 
 [[files]]
 file = "config/caverns_and_chasms-common.toml"
-hash = "2697f81d15401de3729b765a4f5e80095e70710cfa4236c1e280cfaa9d1471fd"
+hash = "63ed7e0ccab9672fc18d22c3e5b301afe7c676808fe7ace2c5a97ec0d33dc3dc"
 
 [[files]]
 file = "config/cfm_wap.server.toml"
@@ -678,7 +678,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
 
 [[files]]
 file = "config/endergetic-common.toml"
@@ -938,7 +938,7 @@ hash = "a05e7cbe7541bff74314da9b23976b072e727387185840645e60f5eb98e989be"
 
 [[files]]
 file = "config/iceandfire/ore_gen_biomes.json"
-hash = "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+hash = "0d8826c81c9ef568036fa0121d8651a5f1f7a7541a6f1e4a45b7db6611ba3fa4"
 
 [[files]]
 file = "config/iceandfire/pixie_village_biomes.json"
@@ -1010,7 +1010,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "2564e4e72b612bfc515e10c8b887b1b5168e7b3a199c53e76ae68b959220db17"
+hash = "9f1230be67b76f802548a1bd234eae1d4922bcb61d63e2f5c3e6dfc30ea32a92"
 
 [[files]]
 file = "config/incontrol/spawner.json"
@@ -1046,7 +1046,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "3a97f6e422cf0f5a272946c2db9fb8128834c0a6b92f92ed06f5db5001f1655b"
+hash = "26bc3f0617c3bf58612b7a77a41074ae0ba034a0b5d84d64dbdf51bb3b259b68"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1058,7 +1058,7 @@ hash = "1df94cf9a97c6889e9fac544a276b91d7b990d96ea981ef76a015a7fd330ccf5"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "23bb31c2b60a4e13d3da432870697be63e136ec2d326fb05fa25696383efedec"
+hash = "0191dc452e5b6c0fc00e2536f9b7dba9c7cb77af54e0ff90174d79355d4ff8b5"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -7262,7 +7262,7 @@ hash = "66b57bde90fd83ca15b442b8921fddfcdf37cf29cc43a7874d15b48b9af92b90"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "b03982bfb443148c933b625335d8851bd9bffcbb770b6d6d922cb771862a64ba"
+hash = "e5baae241dedd22a2f2d6d2b95c435836afa2f9ed98dfe10feef57819a1f7761"
 
 [[files]]
 file = "config/refurbished_furniture.client.toml"
@@ -7278,7 +7278,7 @@ hash = "e441a4d0d6f8ca65617c56691c044351fd49da819a39b251e8389d1a9be7e990"
 
 [[files]]
 file = "config/savage_and_ravage-common.toml"
-hash = "16f2076d09a7127b693a290520157eda12db1ddee316ad348b20cca1061bea88"
+hash = "65df1cfcbe5932df1870cfd8fb80cd2076f8761dd51cfcb62389959108fbff51"
 
 [[files]]
 file = "config/selling_bin-client-1.toml.bak"

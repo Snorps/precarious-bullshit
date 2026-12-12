@@ -780,7 +780,7 @@
 	"New Stone Types" = true
 	"No More Lava Pockets" = true
 	Permafrost = true
-	"Spiral Spires" = true
+	"Spiral Spires" = false
 
 	[world.ancient_wood]
 		"Ancient Fruit Gives Exp" = true
