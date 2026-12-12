@@ -1,0 +1,13 @@
+name = "Continents"
+filename = "Continents_1.20.1_v1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4309e377b2bfd74750c14b611f46017674a64058"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4631020
+project-id = 682515
