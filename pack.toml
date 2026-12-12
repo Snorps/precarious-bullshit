@@ -1,6 +1,6 @@
 name = "Precarious Bullshit"
 author = "Snorps"
-version = "v0.4.5"
+version = "v0.4.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
