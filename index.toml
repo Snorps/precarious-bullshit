@@ -130,7 +130,7 @@ hash = "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "0cb4662faa8b01731f6e5fdb9f8f1ab8d7e8d1aedd4293a91960869767a8431b"
+hash = "5a082ef30d6723b6df98d1f8e1fa207c0b42e0f4ad66852bf384670f1b609604"
 
 [[files]]
 file = "config/alexsmobs/alligator_snapping_turtle_spawns.json"
@@ -1010,7 +1010,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "5f808493e0ef0e8cdec295cd06ba19a7dab4dbdb3f6563d3a842cf166aba2706"
+hash = "27a6a008db1aaf5d463c7160d986f470c7c0855a91d4858b7a036869d9ce9487"
 
 [[files]]
 file = "config/incontrol/spawner.json"

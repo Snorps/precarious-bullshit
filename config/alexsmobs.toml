@@ -694,7 +694,7 @@
 	#Whether to restrict all farseer spawns to near the world border.
 	restrictFarseerSpawns = true
 	#Whether to restrict all underminer spawns to abandoned mineshafts.
-	restrictUnderminerSpawns = true
+	restrictUnderminerSpawns = false
 	#The maximum distance a farseer can spawn from the world border.
 	#Range: 2 ~ 1000000000
 	farseerBorderSpawnDistance = 100

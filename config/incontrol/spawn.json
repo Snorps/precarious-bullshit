@@ -15,7 +15,11 @@
 	"structure": "betterstrongholds:stronghold",
     "when": "onjoin",
     "result": "allow"
-  }, 
+  },
+  {
+    "mob": ["alexsmobs:underminer"],
+    "result": "deny"
+  },  
   {
     "mod": "alexsmobs",
 	"structure": "betterfortresses:fortress",
