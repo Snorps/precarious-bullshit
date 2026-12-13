@@ -5941,8 +5941,16 @@ file = "config/openloader/data/fast leaf decay v2.0.10 (MC 1.20-1.20.6).zip"
 hash = "7ab5bea68e77c2f2e83a5f3889438fffe5c2645ee05647c471c7845d3ee49242"
 
 [[files]]
-file = "config/openloader/data/ffdata_cheaper_maps.zip"
-hash = "e3ac094203405f5ec1ebddd757664242241245c980fb28318ca06e479f625b68"
+file = "config/openloader/data/ffdata_cheaper_maps/data/minecraft/recipes/map.json"
+hash = "91db81cf35bd7d27410a4c9ac9772b9bbae5b2294e14984f30ac8403b9ddcedc"
+
+[[files]]
+file = "config/openloader/data/ffdata_cheaper_maps/pack.mcmeta"
+hash = "e67504afd98856e355361cf9bbec76ca8baa22dad82783ba7394275a32d40faa"
+
+[[files]]
+file = "config/openloader/data/ffdata_cheaper_maps/pack.png"
+hash = "47a18b57cf9e115c42a0771ed264191f318f70549b8ab2f3b0ae52343d16e3e0"
 
 [[files]]
 file = "config/openloader/data/furniture_delight/data/ae2/tags/worldgen/biome/has_meteorites.json"
