@@ -1010,7 +1010,7 @@ hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "53a9318eef96deb57e37c8f1130bb25f4a2cd90db101d884b6a6c198b74940b6"
+hash = "5f808493e0ef0e8cdec295cd06ba19a7dab4dbdb3f6563d3a842cf166aba2706"
 
 [[files]]
 file = "config/incontrol/spawner.json"
@@ -5939,6 +5939,10 @@ hash = "3f144a6f86388e81f5106e174611aedcfa4164b7faf318ce7a92b4f2d0cf2fbd"
 [[files]]
 file = "config/openloader/data/fast leaf decay v2.0.10 (MC 1.20-1.20.6).zip"
 hash = "7ab5bea68e77c2f2e83a5f3889438fffe5c2645ee05647c471c7845d3ee49242"
+
+[[files]]
+file = "config/openloader/data/ffdata_cheaper_maps.zip"
+hash = "e3ac094203405f5ec1ebddd757664242241245c980fb28318ca06e479f625b68"
 
 [[files]]
 file = "config/openloader/data/furniture_delight/data/ae2/tags/worldgen/biome/has_meteorites.json"

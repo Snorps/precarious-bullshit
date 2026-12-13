@@ -1,6 +1,6 @@
 [	
   {
-    "mob": ["alexsmobs:jerboa", "alexsmobs:sugar_glider", "alexsmobs:seal"],
+    "mob": ["alexsmobs:jerboa", "alexsmobs:sugar_glider", "alexsmobs:seal", "alexsmobs:devils_hole_pupfish"],
     "when": "onjoin",
     "result": "allow"
   },
