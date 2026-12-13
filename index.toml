@@ -8305,6 +8305,11 @@ hash = "0a9aba462e21cfbe609e6f297e60d18b8774127b1f9f05bfdbfa50622bd167b9"
 metafile = true
 
 [[files]]
+file = "mods/woodworks.pw.toml"
+hash = "353939cab2b72be526a3ab124c1f7a17bb354f88ee067197f25ebaa807e9dd2d"
+metafile = true
+
+[[files]]
 file = "mods/worldedit.pw.toml"
 hash = "bd1dc13316e2aa9b56c89e7e974057f8da8d6bbfe707ba4210109fc612b782e3"
 metafile = true
