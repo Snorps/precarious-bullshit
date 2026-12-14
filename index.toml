@@ -130,7 +130,7 @@ hash = "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "5a082ef30d6723b6df98d1f8e1fa207c0b42e0f4ad66852bf384670f1b609604"
+hash = "98a17dbf8a4442178b97a00910acc13544cd5891e137c249fb441358b087f849"
 
 [[files]]
 file = "config/alexsmobs/alligator_snapping_turtle_spawns.json"
@@ -8132,6 +8132,11 @@ metafile = true
 [[files]]
 file = "mods/ice-and-fire-dragons.pw.toml"
 hash = "94c7c45a70d0cea86695ecd467f8e5c22510442c53c44291a570986e234428e5"
+metafile = true
+
+[[files]]
+file = "mods/illagers-wear-armor.pw.toml"
+hash = "82cd35f4ec237f05c4b6879f9d9f6a5747eba5b73ec3101d5ac9b43948845594"
 metafile = true
 
 [[files]]
