@@ -13,7 +13,7 @@ keepPotionEffects = false
 #A list of slots ids for keep inventory.
 keepedSlots = [0, 1, 2, 3, 4, 5, 6, 7, 8, 36, 37, 38, 39, 40, 45]
 #Modifier that would be multiplied by your previous experience amount.
-keepedExperienceModifier = 1.0
+keepedExperienceModifier = 0.7
 #Modifier that would be multiplied by your previous hunger amount.
 keepedHungerModifier = 1.0
 #Minumal value of hunger after your death, to prevent spawn with empty hunger bar.
